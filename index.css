@@ -6,11 +6,6 @@
 
 body {
     background: #ffffff;
-    background-size: 55px 55px;
-    background-image: 
-        linear-gradient(to right, #D4F3FE 4px, transparent 1px),
-        linear-gradient(to bottom, #D4F3FE 4px, transparent 1px);
-    min-height: 200vh;
     position: relative
 }
 
@@ -21,19 +16,6 @@ body {
     #navLi5Img {
         display: none;
     }
-    
-    #name {
-        font-size: 55px;
-    }
-
-    #furry {
-        font-size: 25px;
-    }
-
-    #birdie {
-        font-size: 15px;
-    }
-
 }
 
 
@@ -44,7 +26,11 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #ffffff; 
+    background: #ffffff;
+    background-size: 55px 55px;
+    background-image: 
+        linear-gradient(to right, #D4F3FE 4px, transparent 1px),
+        linear-gradient(to bottom, #D4F3FE 4px, transparent 1px);
     background-size: 55px 55px;
     display: flex;
     justify-content: center;
@@ -55,19 +41,20 @@ body {
 
 .splash-content {
     text-align: center;
-    background: white;
     padding: 40px;
     border: 4px #FB44FF solid;
     border-radius: 24px;
+    width: clamp(300px, 50vw, 700px);
 }
 
 .splash-content h1 {
-    font-size: 40px;
+    font-size: clamp(40px ,5vw ,45px);
     margin-bottom: 10px;
 }
 
 #enter-btn {
-    margin-top: 20px;
+    display: block;
+    transform: translate(0, 40%);
     padding: 10px 25px;
     font-size: 20px;
     background-color: #29C6FF;
@@ -75,148 +62,11 @@ body {
     border: none;
     border-radius: 8px;
     cursor: pointer;
+    text-decoration: none;
+    max-width: 200px;
+    margin: auto;
 }
 
 #enter-btn:hover {
     background-color: #5a99f9;
-}
-
-
-/* nav bars */
-#navLi1, 
-#navLi2, 
-#navLi3 {
-    float: right;
-    color: black
-}
-
-#navLi4Img {
-    max-width: 70px;
-    max-height: 70px;;
-}
-
-#navLi5Img {
-    max-width: 100px;
-    max-height: 70px;
-}
-
-#navLi5 {
-    font-size: 30px;
-    color: #29C6FF
-}
-
-.navBar{
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    font-size: 40px;
-}
-
-#navUi, .navLi, a {
-    float: left;
-    padding: 10px;
-    text-decoration: none;
-    list-style-type: none;
-}
-
-
-/* uh body text? */
-/* the name thing */
-.home {
-    position: absolute;
-    top: 25%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-#name {
-    font-size: 200px;
-    font-weight: bold;
-    background: linear-gradient(180deg, #5a99f9 25%, #fb44ff 74%);
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-#furry {
-    position: absolute;
-    top: 0%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 50px;
-    font-weight: bold;
-    text-align: center;
-}
-
-#birdie {
-    position: absolute;
-    top: 95%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 30px;
-}
-
-/* the intro kind thing */
-.uhmIntro {
-    position: absolute;
-    top: 70%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    border: 4px #FB44FF solid;
-    border-radius: 24px;
-    padding: 20px
-}
-
-#nameTwo {
-    font-size: 150px;
-    background: linear-gradient(180deg, #5a99f9 25%, #fb44ff 74%);
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-#orange {
-    font-size: 75px;
-    font-weight: bold;
-    color: #FF9D48
-}
-
-#aText {
-    font-size: 30px;
-}
-
-
-/* footer */
-.footer {
-    width: 100%;
-    bottom: 0;
-    position: absolute;
-}
-
-#toothpaste {
-    width: 100%;
-    min-width: 800px;
-    display: block;
-    bottom: 0
-
-    /* margin-top: -50px; */
-
-    /* position: fixed;
-    left: 0;
-    bottom: 0;
-    width: 100%; */
-}
-
-#footText {
-    position: absolute;
-    top: 85%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 20px;
-    text-align: center;
-    min-width: 500px;
 }
