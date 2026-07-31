@@ -18,6 +18,9 @@ a:link {color: black}
 a:visited {color: black}
 a:hover {color: #29C6FF}
 
+#openButton {
+        display: none;
+    }
 
 /* media stuff */
 @media only screen and (max-width: 1256px) {
@@ -28,6 +31,13 @@ a:hover {color: #29C6FF}
 }
 
 @media only screen and (max-width: 600px) {
+    #openButton {
+        display: block;
+    }
+    .navBar {
+        display: none;
+    }
+
     .uhmIntro {
         max-width: 400px;
     }
@@ -39,6 +49,86 @@ a:hover {color: #29C6FF}
     #footText {
         display: none;
     }
+}
+
+/* mobile nav bar  */
+/* the nav bar */
+#mobileNavLi1 {
+    background-color: #29C6FF;
+    color: white;
+    transition: 0.25s;
+}
+
+#mobileNavLi1 a:visited {
+    color: white;
+}
+
+#mobileNavLi1 a:hover {
+    color: #FF9D48;
+    transition: 0.25s;
+}
+#mobileNavLi1:hover {
+    background: none;
+    transition: 0.25s;
+}
+
+.mobileNavLi, #mobileNavUi a {
+    padding: 10px;
+    text-decoration: none;
+    list-style-type: none;
+    text-align: right;
+}
+
+#mobileNav {
+    transition: 0.5s;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-x: hidden;
+    transform: translate(-5%, -5%);
+    z-index: 1;
+    font-size: 50px;
+}
+
+.mobileNavLi a:hover {
+    color: #fb44ff;
+}
+
+/* the close button  */
+.mobileNavUi .closeButton {
+    position:absolute;
+    top: 0;
+    font-size: 10px;
+    padding: 5px;
+}
+
+.closeButton{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* the open hamburger button  */
+#openButton {
+    position: absolute;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #29C6FF;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    right: 0;
+    margin-right: 20px;
+    transform: translate(0, 20%);
+    transition: 0.5s;
+    }
+
+#openButton:hover {
+    background-color: #fb44ff;
+    }
+
+#openButton.hidden {
+    opacity: 0;
 }
 
 
@@ -83,7 +173,7 @@ a:hover {color: #29C6FF}
     font-size: 40px;
 }
 
-#navUi, .navLi, a {
+#navUi, .navLi, #navUl a {
     float: left;
     padding: 10px;
     text-decoration: none;
