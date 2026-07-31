@@ -8,6 +8,18 @@
     <link rel="stylesheet" href="realIndex.css">
 </head>
 <body>
+    <!-- mobile navbar -->
+     <div id="mobileNav">
+        <ul id="mobileNavUi">
+            <li class="mobileNavLi" id="mobileNavLiSmth"><a href="javascript:void(0)" class="closeButton" onclick="closeNav()">&times;</a></li>
+            <li class="mobileNavLi" id="mobileNavLi1"><a href="index.html">HOME</a></li>
+            <li class="mobileNavLi" id="mobileNavLi2"><a href="about.html">ABOUT</a></li>
+            <li class="mobileNavLi" id="mobileNavLi3"><a href="gallery.html">GALLERY</a></li>
+        </ul>
+    </div>
+
+    <button id="openButton" onclick="openNav()">&#9776;</button>
+
     <div class="navBar">
         <ul id="navUl">
             <li class="navLi" id="navLi4"><a><img id="navLi4Img" src="images/dowPiano.gif"></a></li>
@@ -15,7 +27,7 @@
             <li class="navLi" id="navLi5"><a>click me to change to dark mode!</a></li>
             <li class="navLi" id="navLi1"><a href="gallery.html">GALLERY</a></li>
             <li class="navLi" id="navLi2"><a href="about.html">ABOUT</a></li>
-            <li class="navLi" id="navLi3"><a href="realIndex.html">HOME</a></li>
+            <li class="navLi" id="navLi3"><a href="index.html">HOME</a></li>
         </ul>
     </div>
 
@@ -40,5 +52,7 @@
         <p id="footText">© 2026 Telra. All artworks are original and may not be reproduced without permission</p>
         <p id="footText2">© 2026 Telra</p>
     </div>
+
+    <script src="index.js"></script>
 </body>
 </html>
