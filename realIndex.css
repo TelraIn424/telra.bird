@@ -87,7 +87,7 @@ a:hover {color: #29C6FF}
     right: 0;
     overflow-x: hidden;
     transform: translate(-5%, -5%);
-    z-index: 1;
+    z-index: 2;
     font-size: 50px;
 }
 
@@ -110,7 +110,7 @@ a:hover {color: #29C6FF}
 
 /* the open hamburger button  */
 #openButton {
-    position: absolute;
+    position: fixed;
     font-size: 20px;
     cursor: pointer;
     background-color: #29C6FF;
@@ -121,6 +121,7 @@ a:hover {color: #29C6FF}
     margin-right: 20px;
     transform: translate(0, 20%);
     transition: 0.5s;
+    z-index: 1;
     }
 
 #openButton:hover {
