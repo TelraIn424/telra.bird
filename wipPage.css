@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    background: #ffffff;
+    background-size: 55px 55px;
+    background-image: 
+        linear-gradient(to right, #D4F3FE 4px, transparent 1px),
+        linear-gradient(to bottom, #D4F3FE 4px, transparent 1px);
+    position: relative;
+    min-height: 100vh;
+}
+
+a:link {color: black}
+a:visited {color: black}
+a:hover {color: #29C6FF}
+
+#openButton {
+        display: none;
+    }
+
+/* media stuff */
+@media only screen and (max-width: 1256px) {
+    #navLi5, 
+    #navLi5Img {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    #openButton {
+        display: block;
+    }
+    .navBar {
+        display: none;
+    }
+
+    .uhmIntro {
+        max-width: 400px;
+    }
+
+    #footText2 {
+        display: block;
+    }
+
+    #footText {
+        display: none;
+    }
+}
+
+/* mobile nav bar  */
+/* the nav bar */
+#mobileNavLi1 {
+    background-color: #29C6FF;
+    color: white;
+    transition: 0.25s;
+}
+
+#mobileNavLi1 a:visited {
+    color: white;
+}
+
+#mobileNavLi1 a:hover {
+    color: #FF9D48;
+    transition: 0.25s;
+}
+#mobileNavLi1:hover {
+    background: none;
+    transition: 0.25s;
+}
+
+.mobileNavLi, #mobileNavUi a {
+    padding: 10px;
+    text-decoration: none;
+    list-style-type: none;
+    text-align: right;
+}
+
+#mobileNav {
+    transition: 0.5s;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-x: hidden;
+    transform: translate(-5%, -5%);
+    z-index: 2;
+    font-size: 50px;
+}
+
+.mobileNavLi a:hover {
+    color: #fb44ff;
+}
+
+/* the close button  */
+.mobileNavUi .closeButton {
+    position:absolute;
+    top: 0;
+    font-size: 10px;
+    padding: 5px;
+}
+
+.closeButton{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* the open hamburger button  */
+#openButton {
+    position: fixed;
+    font-size: 40px;
+    cursor: pointer;
+    background-color: #29C6FF;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    right: 0;
+    margin-right: 20px;
+    transform: translate(0, 20%);
+    transition: 0.5s;
+    z-index: 1;
+    }
+
+#openButton:hover {
+    background-color: #fb44ff;
+    }
+
+#openButton.hidden {
+    opacity: 0;
+}
+
+
+/* nav bars */
+.navBar {
+    z-index: 5;
+}
+
+#navLi1, 
+#navLi2, 
+#navLi3 {
+    float: right;
+}
+
+#navLi3 {
+    border: 5px solid #fb44ff;
+    padding: 10px;
+}
+
+#navLi3:link {color: #fb44ff}
+
+#navLi4Img {
+    max-width: 70px;
+    max-height: 70px;;
+}
+
+#navLi5Img {
+    max-width: 100px;
+    max-height: 70px;
+}
+
+#navLi5 {
+    font-size: 30px;
+    color: #29C6FF
+}
+
+.navBar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-size: 40px;
+}
+
+#navUi, .navLi, #navUl a {
+    float: left;
+    padding: 10px;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+
+/* uh body text? */
+/* the name thing */
+.home {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.wip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#wipImg {
+    /* width: clamp(150px, 10vw, 1000px); 
+    height: clamp(150px, 10vh, 1000px); */
+
+    /* width: 500px;
+    height: 500px; */
+
+    /* min-width: 100px;
+    min-height: 100px;
+
+    max-width: 700px;
+    max-height: 700px; */
+
+    height: 50%;
+    width: auto
+}
+
+/* footer */
+#footText2 {
+    display: none;
+}
+
+.footer {
+    width: 100%;
+    bottom: 0;
+    position: absolute;
+}
+
+#toothpaste {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    bottom: 0;
+}
+
+#footText {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    text-align: center;
+    min-width: 500px;
+}
+
+/* still workin on it */
+#footText2 {
+    position: fixed;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    text-align: center;
+}
