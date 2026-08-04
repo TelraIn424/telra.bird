@@ -111,7 +111,7 @@ a:hover {color: #29C6FF}
 /* the open hamburger button  */
 #openButton {
     position: fixed;
-    font-size: 20px;
+    font-size: 40px;
     cursor: pointer;
     background-color: #29C6FF;
     color: white;
