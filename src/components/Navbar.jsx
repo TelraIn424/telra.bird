@@ -63,7 +63,7 @@ function Navbar() {
                         <a>
                             <img
                                 id="navLi4Img"
-                                src="/images/dowPiano.gif"
+                                src="public/images/dowPiano.gif"
                                 alt=""
                             />
                         </a>
@@ -73,7 +73,7 @@ function Navbar() {
                         <a>
                             <img
                                 id="navLi5Img"
-                                src="/images/arrow.png"
+                                src="public/images/arrow.png"
                                 alt=""
                             />
                         </a>

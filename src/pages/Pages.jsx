@@ -26,7 +26,7 @@ function Pages() {
             <div className="footer">
                 <img
                     id="toothpaste"
-                    src="/images/toothpaste.png"
+                    src="public/images/toothpaste.png"
                     alt=""
                 />
 
