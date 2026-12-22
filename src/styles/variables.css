@@ -1,0 +1,20 @@
+
+:root {
+    /* Main colours */
+    --color-background: #ffffff;
+    --color-primary: #29C6FF;
+    --color-secondary: #fb44ff;
+    --color-accent: #FF9D48;
+    --color-text: #000000;
+    --color-text-light: #ffffff;
+
+    /* Background grid */
+    --color-grid: #D4F3FE;
+
+    /* Name gradient */
+    --gradient-name: linear-gradient(
+        180deg,
+        #5a99f9 25%,
+        var(--color-secondary) 74%
+    );
+}

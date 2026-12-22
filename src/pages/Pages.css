@@ -1,0 +1,119 @@
+
+/* uh body text? */
+/* the name thing */
+.home {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#name {
+    font-size: clamp(90px, 15vw, 200px);
+    font-weight: bold;
+    background: var(--gradient-name);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#furry {
+    /* position: absolute; */
+    position: relative;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    font-size: clamp(5px, 7vw, 60px);
+    font-weight: bold;
+    text-align: center;
+    text-align: center;
+}
+
+#birdie {
+    /* position: absolute; */
+    position: relative;
+    top: 95%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    font-size: clamp(5px, 10vw, 30px);
+    text-align: center;
+}
+
+/* the intro kind thing */
+.uhmIntro {
+    position: absolute;
+    /* position: relative; */
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border: 4px var(--color-secondary) solid;
+    border-radius: 24px;
+    padding: 20px
+}
+
+#nameTwo {
+    font-size: clamp(90px, 15vw, 150px);
+    background: var(--gradient-name);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#orange {
+    font-size: clamp(7px, 7vw, 50px);
+    font-weight: bold;
+    color: var(--color-accent)
+}
+
+#aText {
+    font-size: clamp(5px, 5vw, 45px);
+}
+
+
+/* footer */
+#footText2 {
+    display: none;
+}
+
+.footer {
+    width: 100%;
+    bottom: 0;
+    position: absolute;
+}
+
+#toothpaste {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    bottom: 0
+
+    /* margin-top: -50px; */
+
+    /* position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%; */
+}
+
+#footText {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    text-align: center;
+    min-width: 500px;
+}
+
+/* still workin on it */
+#footText2 {
+    position: fixed;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    text-align: center;
+}

@@ -1,0 +1,166 @@
+
+#openButton {
+    display: none;
+}
+
+/* media stuff */
+@media only screen and (max-width: 1256px) {
+    #navLi5,
+    #navLi5Img {
+        display: none;
+    }
+}
+
+/* mobile nav bar */
+/* the nav bar */
+#mobileNavLi1 {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    transition: 0.25s;
+}
+
+#mobileNavLi1 a:visited {
+    color: var(--color-text-light);
+}
+
+#mobileNavLi1 a:hover {
+    color: var(--color-accent);
+    transition: 0.25s;
+}
+
+#mobileNavLi1:hover {
+    background: none;
+    transition: 0.25s;
+}
+
+.mobileNavLi,
+#mobileNavUi a {
+    padding: 10px;
+    text-decoration: none;
+    list-style-type: none;
+    text-align: right;
+}
+
+#mobileNav {
+    transition: width 0.5s ease;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-x: hidden;
+    transform: translate(-5%, -5%);
+    z-index: 2;
+    font-size: 50px;
+}
+
+#mobileNav.open {
+    width: 100%;
+}
+
+.mobileNavLi a:hover {
+    color: #fb44ff;
+}
+
+/* the close button */
+#mobileNavLiSmth {
+    position: relative;
+    height: 50px;
+}
+
+#mobileNavLiSmth .closeButton {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 5px;
+    z-index: 10;
+    cursor: pointer;
+}
+
+/* the open hamburger button */
+#openButton {
+    position: fixed;
+    font-size: 40px;
+    cursor: pointer;
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 10px 15px;
+    border: none;
+    right: 0;
+    margin-right: 20px;
+    transform: translate(0, 20%);
+    transition: 0.5s;
+    z-index: 1;
+}
+
+#openButton:hover {
+    background-color: var(--color-secondary);
+}
+
+#openButton.hidden {
+    display: none;
+}
+
+/* nav bars */
+.navBar {
+    z-index: 5;
+}
+
+#navLi1,
+#navLi2,
+#navLi3 {
+    float: right;
+}
+
+#navLi3 {
+    border: 5px solid var(--color-secondary);
+    padding: 10px;
+}
+
+#navLi3:link {
+    color: var(--color-secondary);
+}
+
+#navLi4Img {
+    max-width: 70px;
+    max-height: 70px;
+}
+
+#navLi5Img {
+    max-width: 100px;
+    max-height: 70px;
+}
+
+#navLi5 {
+    font-size: 30px;
+    color: var(--color-primary);
+}
+
+.navBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-size: 40px;
+}
+
+#navUi,
+.navLi,
+#navUl a {
+    float: left;
+    padding: 10px;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+/* mobile media query */
+@media only screen and (max-width: 600px) {
+    #openButton {
+        display: block;
+    }
+
+    .navBar {
+        display: none;
+    }
+}
