@@ -63,7 +63,7 @@ function Navbar() {
                         <a>
                             <img
                                 id="navLi4Img"
-                                src="public/images/dowPiano.gif"
+                                src={`${import.meta.env.BASE_URL}images/dowPiano.gif`}
                                 alt=""
                             />
                         </a>
@@ -73,7 +73,7 @@ function Navbar() {
                         <a>
                             <img
                                 id="navLi5Img"
-                                src="public/images/arrow.png"
+                                src={`${import.meta.env.BASE_URL}images/arrow.png`}
                                 alt=""
                             />
                         </a>

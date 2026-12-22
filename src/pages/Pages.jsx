@@ -26,7 +26,7 @@ function Pages() {
             <div className="footer">
                 <img
                     id="toothpaste"
-                    src="public/images/toothpaste.png"
+                    src={`${import.meta.env.BASE_URL}images/toothpaste.png`}
                     alt=""
                 />
 
