@@ -26,7 +26,8 @@ a:hover {
     color: var(--color-primary);
 }
 
-@media only screen and (max-width: 600px) {
+/* mobile  */
+@media only screen and (max-width: 800px) {
     #openButton {
         display: block;
     }

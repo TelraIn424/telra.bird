@@ -46,11 +46,13 @@
     width: 0;
     position: fixed;
     top: 0;
+    height: 100%;
     right: 0;
     overflow-x: hidden;
-    transform: translate(-5%, -5%);
     z-index: 2;
     font-size: 50px;
+    background-color: var(--color-text-light);
+    border-left: var(--color-secondary) solid 2px;
 }
 
 #mobileNav.open {
@@ -64,18 +66,20 @@
 /* the close button */
 #mobileNavLiSmth {
     position: relative;
-    height: 50px;
+    height: 70px;
 }
 
 #mobileNavLiSmth .closeButton {
     position: absolute;
-    top: 0;
-    right: 10px;
+    top: 10px;
+    right: 20px;
     font-size: 40px;
     font-weight: bold;
-    padding: 5px;
+    padding: 10px 15px;
+    line-height: 1;
     z-index: 10;
     cursor: pointer;
+    text-decoration: none;
 }
 
 /* the open hamburger button */
@@ -105,6 +109,8 @@
 /* nav bars */
 .navBar {
     z-index: 5;
+    background-color: var(--color-text-light);
+    border-bottom: var(--color-secondary) solid 2px;
 }
 
 #navLi1,
@@ -155,7 +161,7 @@
 }
 
 /* mobile media query */
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 800px) {
     #openButton {
         display: block;
     }

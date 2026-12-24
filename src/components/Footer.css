@@ -1,0 +1,38 @@
+.footer {
+    position: absolute;
+    top: 200vh;
+    left: 0;
+    width: 100%;
+    line-height: 0;
+}
+
+#toothpaste {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#footText,
+#footText2 {
+    position: absolute;
+    bottom: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(12px, 1.5vw, 20px);
+    text-align: center;
+    width: 90%;
+}
+
+#footText2 {
+    display: none;
+}
+
+@media only screen and (max-width: 800px) {
+    #footText {
+        display: none;
+    }
+
+    #footText2 {
+        display: block;
+    }
+}

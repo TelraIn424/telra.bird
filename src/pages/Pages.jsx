@@ -1,10 +1,10 @@
 import "./Pages.css";
+import Footer from "../components/Footer";
 
 function Pages() {
     return (
         <>
             <div className="home">
-                <p id="furry">your local furry</p>
                 <p id="name">TELRA</p>
                 <p id="birdie">a weird bird on the internet</p>
             </div>
@@ -16,14 +16,27 @@ function Pages() {
                 <br />
 
                 <p id="orange">commissions</p>
-                <p id="aText">don't be shy I don't bite :)</p>
+                <p id="aText">you wanna commission me? click here!</p>
 
                 <br />
 
                 <p id="orange">contacts</p>
+
+                <div className="icon-container">
+                    <img 
+                        className="icon"
+                        src={`${import.meta.env.BASE_URL}images/telegram.svg`}
+                    />
+                    <img
+                        className="icon"
+                        src={`${import.meta.env.BASE_URL}images/discord.svg`}
+                    />
+                </div>
             </div>
 
-            <div className="footer">
+            <Footer />
+
+            {/* <div className="footer">
                 <img
                     id="toothpaste"
                     src={`${import.meta.env.BASE_URL}images/toothpaste.png`}
@@ -36,9 +49,8 @@ function Pages() {
                 </p>
 
                 <p id="footText2">© 2026 Telra</p>
-            </div>
+            </div> */}
         </>
     );
 }
-
 export default Pages;
