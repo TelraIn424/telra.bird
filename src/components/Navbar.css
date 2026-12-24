@@ -39,6 +39,7 @@
     text-decoration: none;
     list-style-type: none;
     text-align: right;
+    font-size: clamp(16px, 4vw, 45px);
 }
 
 #mobileNav {
@@ -107,6 +108,12 @@
 }
 
 /* nav bars */
+.navLi a.active {
+    background-color: var(--color-primary);
+    padding: 10px;
+    color: var(--color-text-light);
+}
+
 .navBar {
     z-index: 5;
     background-color: var(--color-text-light);
@@ -117,30 +124,35 @@
 #navLi2,
 #navLi3 {
     float: right;
-}
-
-#navLi3 {
-    border: 5px solid var(--color-secondary);
-    padding: 10px;
+    font-size: clamp(16px, 2.5vw, 35px);
 }
 
 #navLi3:link {
     color: var(--color-secondary);
 }
 
+#navLi4 {
+    display: flex;
+    align-items: center;
+    height: auto;
+    padding: 1px;
+}
+
 #navLi4Img {
-    max-width: 70px;
-    max-height: 70px;
+    width: clamp(25px, 7vw, 60px);
+    height: auto;
+    display: block;
 }
 
 #navLi5Img {
-    max-width: 100px;
-    max-height: 70px;
+    max-width: auto;
+    height: clamp(15px, 5vh, 30px);
 }
 
 #navLi5 {
     font-size: 30px;
     color: var(--color-primary);
+    font-size: clamp(16px, 2.5vw, 35px);
 }
 
 .navBar {

@@ -3,6 +3,7 @@ import "./Navbar.css";
 
 function Navbar() {
     const [navOpen, setNavOpen] = useState(false);
+    const currentPage = window.location.pathname;
 
     function openNav() {
         setNavOpen(true);
@@ -17,7 +18,7 @@ function Navbar() {
             {/* Mobile navbar */}
             <div
                 id="mobileNav"
-                style={{ width: navOpen ? "70%" : "0" }}
+                style={{ width: navOpen ? "30%" : "0" }}
             >
                 <ul id="mobileNavUi">
                     <li className="mobileNavLi" id="mobileNavLiSmth">
@@ -92,7 +93,12 @@ function Navbar() {
                     </li>
 
                     <li className="navLi" id="navLi3">
-                        <a href="index.html">HOME</a>
+                        <a 
+                            href="index.html"
+                            className={currentPage.endsWith("index.html") || currentPage === "/" ? "active" : ""}
+                        >
+                            HOME
+                        </a>
                     </li>
                 </ul>
             </div>

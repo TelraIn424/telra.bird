@@ -1,4 +1,4 @@
-import "./Pages.css";
+import "./Home.css";
 import Footer from "../components/Footer";
 
 function Pages() {
