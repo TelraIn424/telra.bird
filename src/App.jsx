@@ -3,12 +3,16 @@ import "./styles/global.css";
 
 import Navbar from "./components/Navbar";
 import Pages from "./pages/Home";
+import Footer from "./components/Footer";
 
 function App() {
   return (
     <>
-      <Navbar />
-      <Pages />
+      <div id="changeWidthOfUhh">
+        <Navbar />
+        <Pages />
+      </div>
+      <Footer />
     </>
   );
 }

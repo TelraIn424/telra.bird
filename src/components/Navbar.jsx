@@ -18,7 +18,7 @@ function Navbar() {
             {/* Mobile navbar */}
             <div
                 id="mobileNav"
-                style={{ width: navOpen ? "30%" : "0" }}
+                style={{ width: navOpen ? "100%" : "0" }}
             >
                 <ul id="mobileNavUi">
                     <li className="mobileNavLi" id="mobileNavLiSmth">

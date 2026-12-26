@@ -1,5 +1,4 @@
 import "./Home.css";
-import Footer from "../components/Footer";
 
 function Pages() {
     return (
@@ -33,8 +32,6 @@ function Pages() {
                     />
                 </div>
             </div>
-
-            <Footer />
 
             {/* <div className="footer">
                 <img

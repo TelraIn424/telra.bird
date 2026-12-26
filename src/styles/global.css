@@ -4,14 +4,36 @@
     padding: 0;
 }
 
+html, body, #root {
+    margin: 0;
+    min-height: 100%;
+}
+
+#root {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+#changeWidthOfUhh {
+    flex: 1;
+}
+
 body {
     background: var(--color-background);
     background-size: 55px 55px;
     background-image:
         linear-gradient(to right, var(--color-grid) 4px, transparent 1px),
         linear-gradient(to bottom, var(--color-grid) 4px, transparent 1px);
-    min-height: 200vh;
     position: relative;
+}
+
+/* positions footer to the bottom hope this works */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
 }
 
 a:link {
